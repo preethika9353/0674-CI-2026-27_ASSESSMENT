@@ -39,7 +39,7 @@ This project does Exploratory Data Analysis (EDA) and Feature Engineering on the
 `hour_of_day`, `day`, `is_night`, `error_balance_orig`, `error_balance_dest`, `amount_ratio`, `amount_log`, `dest_is_merchant`, `orig_emptied`, `dest_zero_before`, `is_risky_type`, `amount_bin`
 
 ## Files
-- `paysim_eda_easy.ipynb`: the notebook with all the tasks
+- `fraud_detection.ipynb`: the notebook with all the tasks
 - `PS_50k.csv`: the sample dataset
 - `fraud_detection.csv`: the dataset after feature engineering 
 
